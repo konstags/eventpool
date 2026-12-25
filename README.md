@@ -1,4 +1,4 @@
-# HikeFlow
+# EventPool
 
 Less organizing. More hiking.
 

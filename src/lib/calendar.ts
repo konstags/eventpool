@@ -39,7 +39,7 @@ function locationText(h: CalendarHike): string {
 }
 
 function detailsText(h: CalendarHike): string {
-  return (h.description ? h.description + '\n\n' : '') + 'HikeFlow: ' + appLink()
+  return (h.description ? h.description + '\n\n' : '') + 'EventPool: ' + appLink()
 }
 
 export function googleCalendarUrl(h: CalendarHike): string {
@@ -63,7 +63,7 @@ export function buildIcs(h: CalendarHike): string {
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//HikeFlow//EN',
+    'PRODID:-//EventPool//EN',
     'CALSCALE:GREGORIAN',
     'BEGIN:VEVENT',
     'UID:' + h.id + '@hikeflow',

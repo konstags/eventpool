@@ -1,4 +1,4 @@
-/* Shared HikeFlow look. Brand green #166534. */
+/* Shared EventPool look. Brand green #166534. */
 .hf-header { background: #166534; color: #fff; position: sticky; top: 0; z-index: 1000; box-shadow: 0 1px 4px rgba(0,0,0,.15); }
 .hf-header-inner { max-width: 720px; margin: 0 auto; padding: 10px 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
 .hf-brand { color: #fff; text-decoration: none; font-weight: 700; font-size: 1.25rem; display: flex; flex-direction: column; line-height: 1.2; }

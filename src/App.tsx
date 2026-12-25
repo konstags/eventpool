@@ -125,7 +125,7 @@ function App() {
       <header className="hf-header">
         <div className="hf-header-inner">
           <a href="#/hikes" className="hf-brand">
-            {'🥾'} HikeFlow
+            {'🥾'} EventPool
             <span className="hf-tagline">Less organizing. More hiking.</span>
           </a>
           {signedIn && (

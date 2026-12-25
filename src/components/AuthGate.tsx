@@ -106,7 +106,7 @@ export default function AuthGate({ initialError = null }: { initialError?: strin
   return (
     <section className="hf-card hf-auth-card" aria-labelledby="hf-auth-title">
       <h1 id="hf-auth-title" className="hf-page-title" style={{ marginTop: 0 }}>
-        Sign in to HikeFlow
+        Sign in to EventPool
       </h1>
 
       {step === 'email' ? (
