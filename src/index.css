@@ -1,9 +1,13 @@
+@import './styles/ui.css';
+
 :root {
-  font-family: Inter, system-ui, Arial, sans-serif;
-  color: #1f2937;
-  background-color: #f8fafc;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: var(--hf-text);
+  background-color: var(--hf-bg);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 * {
@@ -13,18 +17,18 @@
 body {
   margin: 0;
   min-width: 320px;
+  line-height: 1.5;
 }
 
-main {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 32px 20px;
+button, input, select, textarea {
+  font-family: inherit;
 }
 
-h1 {
-  color: #166534;
-}
-
-h2 {
-  color: #334155;
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: none;
+  box-shadow: var(--hf-focus);
 }

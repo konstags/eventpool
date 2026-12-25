@@ -1,3 +1,39 @@
+# HikeFlow
+
+Less organizing. More hiking.
+
+## Run locally
+
+1. Install dependencies (first time, or after pulling changes):
+
+   ```bash
+   npm install
+   ```
+
+2. Create a `.env.local` file in the project root with your Supabase keys:
+
+   ```
+   VITE_SUPABASE_URL=...
+   VITE_SUPABASE_PUBLISHABLE_KEY=...
+   ```
+
+3. Start the dev server:
+
+   ```bash
+   npm run dev
+   ```
+
+   Then open http://localhost:5173 in your browser.
+
+Other commands:
+
+- `npm run build` builds the production version into `dist/`.
+- `npm run preview` serves that build locally to check it.
+
+> On the work Mac with the company npm config, install with
+> `NPM_CONFIG_USERCONFIG=/dev/null npm install --registry=https://registry.npmjs.org/`
+
+---
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
